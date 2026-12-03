@@ -78,7 +78,7 @@ retail-sales-forecasting/
 - [x] Requirements documented
 - [x] Dataset download instructions documented (`docs/DATASET.md`)
 - [x] Dataset loading and schema-inspection tooling (`src/data_loader.py`) with tests
-- [ ] Real dataset downloaded and inspected (manual Kaggle step — see `docs/DATASET.md`)
+- [x] Real dataset downloaded and inspected (`notebooks/01_data_overview.ipynb`)
 - [ ] Data cleaning and EDA
 - [ ] Baseline forecasts
 - [ ] Feature engineering and leakage tests

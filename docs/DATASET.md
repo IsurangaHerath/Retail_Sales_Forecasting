@@ -76,7 +76,7 @@ output is recorded.
 
 - **Target:** `sales` (units sold for a given store/family/date).
 - **Granularity:** daily.
-- **Documented training range:** 2013-01-01 to 2017-08-31 (verify on download).
+- **Training range:** 2013-01-01 to 2017-08-15 (verified, see below).
 
 ## Terms and attribution
 
@@ -91,6 +91,24 @@ output is recorded.
 
 ## Verification status
 
-- [ ] Real files downloaded to `data/raw/`
-- [ ] `python -m src.data_loader` run and output recorded
-- [ ] Schema, date range and row counts confirmed against the expectations above
+- [x] Real files downloaded to `data/raw/`
+- [x] `python -m src.data_loader` run and output recorded
+- [x] Schema, date range and row counts confirmed against the expectations above
+
+### Verified results
+
+| File | Rows | Missing values |
+|------|------|----------------|
+| `train.csv` | 3,000,888 | none |
+| `test.csv` | 28,512 | none |
+| `stores.csv` | 54 | none |
+| `transactions.csv` | 83,488 | none |
+| `oil.csv` | 1,218 | `dcoilwtico`: 43 |
+| `holidays_events.csv` | 350 | none |
+
+- Columns match the expected schema. No duplicate rows.
+- Actual training range: **2013-01-01 to 2017-08-15** (1688 calendar days,
+  1684 unique dates). The 4 missing dates are 25 December of 2013-2016
+  (stores closed).
+- 54 stores, 33 product families.
+- See `notebooks/01_data_overview.ipynb`.
