@@ -82,7 +82,7 @@ retail-sales-forecasting/
 - [x] Data cleaning and EDA (`src/preprocessing.py`, `notebooks/02_eda.ipynb`)
 - [x] Baseline forecasts (`notebooks/03_baselines.ipynb`)
 - [x] Feature engineering and leakage tests (`src/features.py`)
-- [ ] Machine Learning model and evaluation
+- [x] Machine Learning model and evaluation (`notebooks/04_model.ipynb`)
 - [ ] Final documentation and results
 
 ## Limitations and Future Improvements

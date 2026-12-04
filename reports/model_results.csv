@@ -1,0 +1,5 @@
+model,valid_MAE,valid_RMSE,test_MAE,test_RMSE
+Random Forest,49839.0,61106.0,57895.0,74062.0
+Seasonal naive (7 days),53272.0,81596.0,119419.0,155118.0
+Moving average (7 days),118100.0,143033.0,119738.0,132057.0
+Naive,144826.0,187966.0,179761.0,201650.0
