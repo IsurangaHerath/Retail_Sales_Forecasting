@@ -80,7 +80,7 @@ retail-sales-forecasting/
 - [x] Dataset loading and schema-inspection tooling (`src/data_loader.py`) with tests
 - [x] Real dataset downloaded and inspected (`notebooks/01_data_overview.ipynb`)
 - [x] Data cleaning and EDA (`src/preprocessing.py`, `notebooks/02_eda.ipynb`)
-- [ ] Baseline forecasts
+- [x] Baseline forecasts (`notebooks/03_baselines.ipynb`)
 - [ ] Feature engineering and leakage tests
 - [ ] Machine Learning model and evaluation
 - [ ] Final documentation and results
